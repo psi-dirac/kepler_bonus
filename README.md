@@ -6,7 +6,11 @@ All groups will also be responsible for looking at an additional 1000 unique lig
 Use get_lightcurves.py to download the lightcurves from the csv list. 
 You can run it either interactively or from the command line. 
 Check the code for defaults and modify it as necessary.
-NOTE: The 2000 lightcurves each group is responsible for is ~20 GB of data. It takes a while (~1 hr) to download all of them.
+
+    NOTE: 
+    The 2000 lightcurves each group is responsible for is ~20 GB of data. 
+    It takes a while (~1 hr) to download all of them.
+
 It is possible to download them in chunks if that makes it easier. Check the code for details.
 
 plot_lightcurve.py gives you a bare bones example of what some of the data in the fits files looks like as a light curve.
